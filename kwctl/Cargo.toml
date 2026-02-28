@@ -35,7 +35,7 @@ serde_yaml = "0.9.34"
 tar = "0.4.40"
 termimad = "0.33.0"
 thiserror = "2.0"
-time = "0.3.36"
+time = "0.3.47"
 tiny-bench = "0.4"
 tokio = { version = "^1.42.0", features = ["full"] }
 tracing = "0.1"
